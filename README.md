@@ -4,6 +4,8 @@ Subscriptions renew by themselves and the notice period is easy to miss: this tr
 
 **Use it free:** https://hmsk.life/tools/subscription-tracker/
 
+[![Subscription Tracker: screenshot](https://hmsk.life/assets/images/tools/subscription-tracker.png)](https://hmsk.life/tools/subscription-tracker/)
+
 ## What it does
 
 - Keeps a list of subscriptions and contracts: name, price, currency (EUR, GBP, USD, CHF), billing cycle (weekly to yearly), next renewal date, notice period, category, note.
